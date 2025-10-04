@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gazicanos Food - Portfólio Compl-eto do Restaurante Mozambicano</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body class="bg-green-50">
+    <!-- Header -->
+    <header class="bg-green-800 shadow-lg sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center" role="navigation" aria-label="Menu principal">
+            <div class="text-2xl font-bold text-white" id="logo">Gazicanos Food <i class="fas fa-utensils ml-2"></i></div>
+            <button class="md:hidden text-white text-xl" id="menu-btn" aria-label="Abrir menu" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="hidden md:flex space-x-6" id="nav-links">
+                <li><a href="#home" class="nav-link text-white hover:text-yellow-300 transition" aria-label="Ir para Home">Home</a></li>
+                <li><a href="#about" class="nav-link text-white hover:text-yellow-300 transition" aria-label="Ir para Sobre">Sobre</a></li>
+                <li><a href="#services" class="nav-link text-white hover:text-yellow-300 transition" aria-label="Ir para Serviços">Serviços</a></li>
+                <li><a href="#menu" class="nav-link text-white hover:text-yellow-300 transition" aria-label="Ir para Cardápio">Cardápio</a></li>
+                <li><a href="#testimonials" class="nav-link text-white hover:text-yellow-300 transition" aria-label="Ir para Depoimentos">Depoimentos</a></li>
+                <li><a href="#gallery" class="nav-link text-white hover:text-yellow-300 transition" aria-label="Ir para Galeria">Galeria</a></li>
+                <li><a href="#contacts" class="nav-link text-white hover:text-yellow-300 transition" aria-label="Ir para Contactos">Contactos</a></li>
+                <li><a href="#reservation" class="nav-link text-white hover:text-yellow-300 transition" aria-label="Ir para Reservar">Reservar</a></li>
+                <li><a href="#order" class="nav-link text-white hover:text-yellow-300 transition" aria-label="Ir para Encomendar">Encomendar</a></li>
+            </ul>
+            <ul id="mobile-menu" class="md:hidden hidden">
+                <li><a href="#home" class="block py-2 text-white hover:bg-green-600 transition" onclick="toggleMenu()">Home</a></li>
+                <li><a href="#about" class="block py-2 text-white hover:bg-green-600 transition" onclick="toggleMenu()">Sobre</a></li>
+                <li><a href="#services" class="block py-2 text-white hover:bg-green-600 transition" onclick="toggleMenu()">Serviços</a></li>
+                <li><a href="#menu" class="block py-2 text-white hover:bg-green-600 transition" onclick="toggleMenu()">Cardápio</a></li>
+                <li><a href="#testimonials" class="block py-2 text-white hover:bg-green-600 transition" onclick="toggleMenu()">Depoimentos</a></li>
+                <li><a href="#gallery" class="block py-2 text-white hover:bg-green-600 transition" onclick="toggleMenu()">Galeria</a></li>
+                <li><a href="#contacts" class="block py-2 text-white hover:bg-green-600 transition" onclick="toggleMenu()">Contactos</a></li>
+                <li><a href="#reservation" class="block py-2 text-white hover:bg-green-600 transition" onclick="toggleMenu()">Reservar</a></li>
+                <li><a href="#order" class="block py-2 text-white hover:bg-green-600 transition" onclick="toggleMenu()">Encomendar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero-bg min-h-screen flex items-center justify-center text-center text-white relative fade-in">
+        <div class="parallax-bg"></div>
+        <div class="container mx-auto px-4 relative z-10">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4 animate__animated animate__fadeInUp">Bem Vindo ao Gazicanos Food!</h1>
+            <p class="text-lg md:text-xl mb-8 animate__animated animate__fadeInUp animate__delay-1s">Sabores autênticos inspirados na culinária de Moçambique, trazidos à sua mesa com paixão. Desfrute de uma experiência culinária única no coração de Moçambique.</p>
+            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/c334a01d-c1f7-4fea-a555-6848b3aec6d0.png" alt="Variedade de pratos moçambicanos frescos e quentes, incluindo frango piri-piri, peixe grelhado, frutas tropicais e legumes coloridos, servidos em uma mesa de cachimbo de madeira com atmosfera festiva" class="mx-auto mb-8 rounded-lg shadow-2xl animate__animated animate__fadeIn" />
+            <a href="#menu" class="bg-yellow-400 text-green-800 px-8 py-3 rounded-full text-lg font-bold hover:bg-yellow-300 transition bounce">Explorar Nosso Cardápio</a>
+        </div>
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 text-white animate__animated animate__bounce">
+            <i class="fas fa-chevron-down text-3xl"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-white fade-in">
+        <div class="container mx-auto px-4 slide-in-left">
+            <div class="flex flex-col md:flex-row items-center">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/2682aa1a-1a0c-44cc-bb69-a05ce7ded427.png" alt="Vista interna do restaurante Gazicanos Food com mesas de madeira, plantas verdes, decoração moçambicana, iluminação quente, ambiente acolhedor e convidador" class="md:w-1/2 mb-8 md:mb-0 rounded-lg shadow-2xl" />
+                <div class="md:w-1/2 md:pl-8 slide-in-right">
+                    <h2 class="text-4xl font-bold mb-8 text-center md:text-left">Sobre Nós</h2>
+                    <p class="text-lg mb-4">O Gazicanos Food está dedicado a trazer os ricos sabores da culinária moçambicana. Da piri-piri ao marisco fresco, cozinhamos com ingredientes frescos e autênticos, inspirados nas regiões diversas de Moçambique para criar experiências inesquecíveis.</p>
+                    <p class="text-lg mb-6">Fundado em 2023 em Maputo, estamos rapidamente nos tornando um favorito entre os amantes de comida que buscam sabores ousados e hospitalidade calorosa. Nossa cozinha é um reflexo da diversidade cultural de Moçambique, combinando influências portuguesas, africanas e indianas.</p>
+                    <div class="text-center md:text-left">
+                        <span class="bg-green-600 text-white px-4 py-2 rounded-full font-bold">Abosto às 17h - Fechado às 22h</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 bg-gray-100 fade-in">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12">Nossos Serviços</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-lg card text-center">
+                    <i class="fas fa-utensils text-4xl text-green-500 mb-4 animate__animated animate__zoomIn"></i>
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/34b9aa71-e49d-4648-8e38-d630d80b558f.png" alt="Sala de jantar com mesas cheias de refeições moçambicanas, incluindo pratos de frango piri-piri e mariscos, com luzes quentes e ambiente acolhedor" class="rounded mb-4" />
+                    <h3 class="text-2xl font-bold mb-4">Jantar no Restaurante</h3>
+                    <p class="mb-4">Delicie-se com nossos pratos moçambicanos numa atmosfera aconchegante. Capacidade para até 60 pessoas. Ambiente familiar ideal para celebrações.</p>
+                    <div class="text-yellow-600 font-bold">Prato Principal: 600 MZN</div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg card text-center">
+                    <i class="fas fa-shopping-cart text-4xl text-red-500 mb-4 animate__animated animate__zoomIn"></i>
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/a2f259b6-9dd4-476e-a378-d996f949a467.png" alt="Sacos de entrega com comida moçambicana quente, incluindo cachorros-quentes piri-piri e tortilhas, prontos para entrega rápida" class="rounded mb-4" />
+                    <h3 class="text-2xl font-bold mb-4">Fast Food & Delivery</h3>
+                    <p class="mb-4">Pratos rápidos e entregas velozes através de todo o centro de Maputo. Entrega gratuita acima de 1000 MZN.</p>
+                    <div class="text-yellow-600 font-bold">Combo Fast Food: 400 MZN</div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg card text-center">
+                    <i class="fas fa-coffee text-4xl text-blue-500 mb-4 animate__animated animate__zoomIn"></i>
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/b3b1d614-304d-430e-95b1-c7180b02fa4d.png" alt="Vários copos de bebidas moçambicanas como leite de hibisco, refrigerantes caseiros e cafés tropicais, servidos em uma mesa decorada" class="rounded mb-4" />
+                    <h3 class="text-2xl font-bold mb-4">Bebidas & Drinks</h3>
+                    <p class="mb-4">Bebidas tradicionais moçambicanas e refrescos internacionais para acompanhar sua refeição. Diversa seleção de vinhos locais.</p>
+                    <div class="text-yellow-600 font-bold">Bebida Local: 250 MZN</div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg card text-center">
+                    <i class="fas fa-wine-bottle text-4xl text-purple-500 mb-4 animate__animated animate__zoomIn"></i>
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/fe49a761-87aa-46d5-992d-e50a87ab7bc9.png" alt="Garçons servindo cocktails tropicais moçambicanos como Moçanga e vinhos locais, com clima festivo" class="rounded mb-4" />
+                    <h3 class="text-2xl font-bold mb-4">Cocktails Tropicais</h3>
+                    <p class="mb-4">Desfrute de nossos cocktails inspirados em Moçambique com frutas locais. Perfeito para eventos especiais.</p>
+                    <div class="text-yellow-600 font-bold">Cocktail Tropical: 500 MZN</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-16 bg-white fade-in">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12">Nosso Cardápio Completo</h2>
+            <div class="text-center mb-8">
+                <button class="filter-btn active" onclick="filterMenu('all')">Todos</button>
+                <button class="filter-btn" onclick="filterMenu('prato-principal')">Pratos Principais</button>
+                <button class="filter-btn" onclick="filterMenu('entrada')">Entradas</button>
+                <button class="filter-btn" onclick="filterMenu('bebida')">Bebidas</button>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="menu-grid">
+                <div class="bg-gray-100 p-6 rounded-lg shadow-lg menu-card" data-category="prato-principal">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/ae0696f8-f5c9-4df5-ae4f-a813b4ee3e00.png" alt="Frango piri-piri moçambicano suculento com molho picante, servido com arroz branco, mangas frescas e ervas aromáticas" class="w-full h-48 object-cover rounded-lg mb-4" />
+                    <h3 class="text-xl font-bold mb-2">Frango Piri-Piri</h3>
+                    <p class="mb-4">Frango marinado em molho piri-piri moçambicano, assado perfeitamente. Acompanhado de arroz e salada.</p>
+                    <div class="text-yellow-600 font-bold text-right">650 MZN</div>
+                </div>
+                <div class="bg-gray-100 p-6 rounded-lg shadow-lg menu-card" data-category="prato-principal">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/6836ee6f-c444-4fc3-a33c-48ae06fbba9f.png" alt="Matapa cremoso moçambicano de folhas de mandioca e camarão, salgado do caldo, com tomate e óleo de palmeira" class="w-full h-48 object-cover rounded-lg mb-4" />
+                    <h3 class="text-xl font-bold mb-2">Matapa</h3>
+                    <p class="mb-4">Folhas de mandioca em molho cremoso com camarão e especiarias tradicionais. Servido com fuba.</p>
+                    <div class="text-yellow-600 font-bold text-right">700 MZN</div>
+                </div>
+                <div class="bg-gray-100 p-6 rounded-lg shadow-lg menu-card" data-category="prato-principal">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/44aa8866-9d1b-49ee-af34-ca3fa1e5fa58.png" alt="Pescada amandina moçambicana frita crocante servida com óleo de amandim, cebola, tomate e limão" class="w-full h-48 object-cover rounded-lg mb-4" />
+                    <h3 class="text-xl font-bold mb-2">Pescada Amandina</h3>
+                    <p class="mb-4">Peixe frito crocante em molho de amandiça, acompanhado de legumes frescos.</p>
+                    <div class="text-yellow-600 font-bold text-right">550 MZN (para 2 pessoas)</div>
+                </div>
+                <div class="bg-gray-100 p-6 rounded-lg shadow-lg menu-card" data-category="prato-principal">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/4cc42606-8e1f-472e-a963-a9b05960550e.png" alt="Galinha na pimenta moçambicana tenra com molho picante, arroz e vegetais frescos" class="w-full h-48 object-cover rounded-lg mb-4" />
+                    <h3 class="text-xl font-bold mb-2">Galinha na Pimenta</h3>
+                    <p class="mb-4">Galinha marinada em molho de pimenta africana, rica em sabor. Acompanhada de arroz.</p>
+                    <div class="text-yellow-600 font-bold text-right">600 MZN</div>
+                </div>
+                <div class="bg-gray-100 p-6 rounded-lg shadow-lg menu-card" data-category="prato-principal">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/6723155e-cc2d-48f2-a69c-417a1975665f.png" alt="Peixe com batata moçambicano assado com batatas, cebola, tomate e ervas do oceano Índico" class="w-full h-48 object-cover rounded-lg mb-4" />
+                    <h3 class="text-xl font-bold mb-2">Peixe com Batata</h3>
+                    <p class="mb-4">Peixe fresco grelhado com batatas e molho de ervas moçambicanas.</p>
+                    <div class="text-yellow-600 font-bold text-right">650 MZN</div>
+                </div>
+                <div class="bg-gray-100 p-6 rounded-lg shadow-lg menu-card" data-category="bebida">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/535fab33-1f4c-4903-83d3-3242deb0e5ee.png" alt="Cerveja Laurentina moçambicana clássica em garrafa fria, servida com cheira" class="w-full h-48 object-cover rounded-lg mb-4" />
+                    <h3 class="text-xl font-bold mb-2">Cerveja Laurentina</h3>
+                    <p class="mb-4">Cerveja artesanal local moçambicana, refrescante e perfeita para refeições.</p>
+                    <div class="text-yellow-600 font-bold text-right">300 MZN (garrafa)</div>
+                </div>
+                <div class="bg-gray-100 p-6 rounded-lg shadow-lg menu-card" data-category="bebida">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/cccf7e28-77cd-4a30-8716-8267a029a50a.png" alt="Vinho tinto moçambicano servido em taça, com garrafas e ambiente festivo" class="w-full h-48 object-cover rounded-lg mb-4" />
+                    <h3 class="text-xl font-bold mb-2">Vinho Tinto (Limpopo)</h3>
+                    <p class="mb-4">Vinho da região do Limpopo, pleno de sabores moçambicanos autênticos.</p>
+                    <div class="text-yellow-600 font-bold text-right">400 MZN (copo)</div>
+                </div>
+                <div class="bg-gray-100 p-6 rounded-lg shadow-lg menu-card" data-category="bebida">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/02e03340-2e4c-4dde-9237-08eb3d9e429a.png" alt="Sumo de hibisco natural moçambicano servido em copo, com frutas tropicais ao redor" class="w-full h-48 object-cover rounded-lg mb-4" />
+                    <h3 class="text-xl font-bold mb-2">Sumo de Hibisco (Fresh)</h3>
+                    <p class="mb-4">Refrigerante natural de hibisco moçambicano, saudável e delicioso.</p>
+                    <div class="text-yellow-600 font-bold text-right">250 MZN</div>
+                </div>
+                <div class="bg-gray-100 p-6 rounded-lg shadow-lg menu-card" data-category="bebida">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/07df6be0-177b-4df9-9ac0-b02d52be3206.png" alt="Cocktail Moçanga com frutas tropicais, rum e sucos locais moçambicanos" class="w-full h-48 object-cover rounded-lg mb-4" />
+                    <h3 class="text-xl font-bold mb-2">Cocktail Moçanga</h3>
+                    <p class="mb-4">Cocktail tropical moçambicano feito com frutas locais e rum.</p>
+                    <div class="text-yellow-600 font-bold text-right">500 MZN</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-16 bg-gray-100 fade-in">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-12">O que Nossos Clientes Dizem</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-lg animate__animated animate__fadeInUp">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d24f6ec7-82a9-4c1f-a29a-5914f8b7274a.png" alt="Foto de Maria Silva, cliente satisfeito" class="w-20 h-20 rounded-full mx-auto mb-4" />
+                    <p class="text-lg italic mb-4">"O Frango Piri-Piri é incrível! Nunca comi algo tão delicioso em Moçambique. Recomendo para todos que amam sabores intensos!"</p>
+                    <h3 class="font-bold">Maria Silva</h3>
+                    <div class="flex justify-center mt-2">
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg animate__animated animate__fadeInUp">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/b2891062-26fc-486b-b05c-36b5f9cd5a06.png" alt="Foto de João Pereira, cliente satisfeito" class="w-20 h-20 rounded-full mx-auto mb-4" />
+                    <p class="text-lg italic mb-4">"A qualidade do serviço de entrega é excepcional. Sempre pontual e comida quente. Melhor restaurante de comida moçambicana!"</p>
+                    <h3 class="font-bold">João Pereira</h3>
+                    <div class="flex justify-center mt-2">
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg animate__animated animate__fadeInUp">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/120fb53b-360f-43c8-b133-0ef17a3877fb.png" alt="Foto de Catarina Dias, cliente satisfeito" class="w-20 h-20 rounded-full mx-auto mb-4" />
+                    <p class="text-lg italic mb-4">"A atmosfera e as bebidas são perfeitas. Uma experiência culinária inesquecível. Volto sempre!"</p>
+                    <h3 class="font-bold">Catarina Dias</h3>
+                    <div class="flex justify-center mt-2">
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-16 bg-white fade-in">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-12">Nossa Galeria</h2>
+            <div class="gallery">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/4b98f84c-a686-4b7c-a85b-7b489d18763c.png" alt="Imagem de prato especial no restaurante Gasicanos Food, mostrando apresentação elegante de comida moçambicana" />
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/56f36e43-859e-460d-82f5-6f30bc19eab8.png" alt="Interior do restaurante com decoração moçambicana e mesas preparadas para jantar" />
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/56692716-7fc5-49af-a957-b726c51a6ef6.png" alt="Chef preparando um prato tradicional moçambicano na cozinha profissional" />
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/f54b5ce1-3224-410a-a003-e32967e820b5.png" alt="Coleção de bebidas tropicais e cocktails preparados para servir aos clientes" />
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/24ed2a74-0010-4f11-b3e6-54697e21d247.png" alt="Equipe sorridente do Gazicanos Food pronta para atender os clientes" />
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/4050936f-452a-4d1c-888e-97299808bdb0.png" alt="Cliente feliz desfrutando de uma refeição deliciosa no restaurante" />
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d19ff45a-6bdc-4725-a9ff-65633fbefdf1.png" alt="Arranjo de frutas tropicais usadas em pratos moçambicanos e bebidas" />
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/04139b1d-e6a2-4119-af33-f289c5919bd5.png" alt="Evento festivo no restaurante com comida moçambicana para celebrações" />
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacts Section -->
+    <section id="contacts" class="py-16 bg-gray-100 fade-in">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12">Contacte-nos</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <a href="tel:+258871259750" class="text-black hover:text-red-500">
+                    <i class="fas fa-phone text-4xl text-yellow-500 mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-2">Telefone</h3>
+                    <p class="text-gray-700">+258 87 1259 750</p>
+                </a>
+                <a href="mailto:info@gazicanosfood.co.mz" class="text-black hover:text-red-500">
+                    <i class="fas fa-envelope text-4xl text-green-500 mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-2">Email</h3>
+                    <p class="text-gray-700">info@gazicanosfood.co.mz</p>
+                </a>
+                <a href="https://www.instagram.com/gazicanosfood" target="_blank" class="text-black hover:text-red-500">
+                    <i class="fab fa-instagram text-4xl text-pink-500 mb-4 hover:text-pink-600"></i>
+                    <h3 class="text-2xl font-bold mb-2">@gazicanosfood</h3>
+                    <p class="text-gray-700">Siga-nos no Instagram para novidades!</p>
+                </a>
+                <div class="md:col-span-3 mt-8">
+                    <i class="fas fa-map-marker-alt text-4xl text-red-500"></i>
+                    <h3 class="text-2xl font-bold mb-2">Localização</h3>
+                    <p class="text-gray-700">Avenida Marginal 123, Maputo, Moçambique</p>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7302.522497859847!2d32.5825!3d-25.9661!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1effd8a1e8e8e8e8%3A0x1234567890abcdef!2sMaputo%2C%20Mozambique!5e0!3m2!1sen!2s!4v1699999999999" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reservation" class="py-16 bg-white fade-in">
+        <div class="container mx-auto px-4 max-w-2xl">
+            <h2 class="text-4xl font-bold text-center mb-8">Reserve Sua Mesa</h2>
+            <div class="bg-gray-50 p-8 rounded-lg shadow-lg reservation-form">
+                <form id="reservationForm">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                        <input type="text" id="name" placeholder="Nome" class="w-full p-3 border rounded-lg" required aria-label="Digite seu nome">
+                        <input type="email" id="email" placeholder="Email" class="w-full p-3 border rounded-lg" required aria-label="Digite seu email">
+                        <input type="tel" id="phone" placeholder="Telefone" class="w-full p-3 border rounded-lg" required aria-label="Digite seu telefone">
+                        <input type="date" id="date" class="w-full p-3 border rounded-lg" required aria-label="Selecione a data">
+                        <select id="time" class="w-full p-3 border rounded-lg" required aria-label="Selecione a hora">
+                            <option value="">Selecionar hora</option>
+                            <option value="12:00">12:00</option>
+                            <option value="13:00">13:00</option>
+                            <option value="18:00">18:00</option>
+                            <option value="19:00">19:00</option>
+                            <option value="20:00">20:00</option>
+                        </select>
+                        <input type="number" id="guests" placeholder="Número de pessoas" class="w-full p-3 border rounded-lg" min="1" required aria-label="Digite o número de pessoas">
+                    </div>
+                    <textarea id="message" placeholder="Mensagem adicional (opcional)" class="w-full p-3 border rounded-lg mb-4" rows="4" aria-label="Digite uma mensagem adicional"></textarea>
+                    <button type="submit" class="bg-green-600 text-white px-6 py-3 rounded-lg font-bold hover:bg-green-700 transition">Reservar Mesa</button>
+                </form>
+                <div id="reservationAlert" class="alert"></div>
+                <div class="newsletter mt-6">
+                    <h4 class="font-bold mb-2">Inscreva-se na nossa Newsletter</h4>
+                    <input type="email" placeholder="Seu email" class="w-full p-2 rounded mb-2" id="newsletterEmail">
+                    <button onclick="subscribeNewsletter()" class="bg-yellow-400 text-green-800 px-4 py-2 rounded-lg">Inscrever-se</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section id="order" class="py-16 bg-gray-100 text-center fade-in">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold mb-8">Faça Sua Encomenda</h2>
+            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/b33d1d12-6944-4b76-bb4e-29e9b75a766a.png" alt="Ecrã do telemóvel mostrando chat no WhatsApp com Gazicanos Food, exibindo mensagens sobre encomendar pratos moçambicanos como piri-piri e matapa com preços" class="mx-auto mb-8 rounded-lg shadow-2xl" />
+            <p class="text-lg mb-8">Pronto para experimentar nossos deliciosos pratos moçambicanos? Clique abaixo para abrir o WhatsApp e encomendar agora!</p>
+            <a href="https://wa.me/258871259750?text=Olá%20Gazicanos%20Food,%20gostaria%20de%20fazer%20uma%20encomenda%20de%20..." target="_blank" class="whatsapp-btn inline-block text-lg font-bold no-underline">
+                <i class="fab fa-whatsapp"></i> Encomendar via WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-green-800 text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <div class="flex justify-center space-x-8 mb-4">
+                <a href="https://www.facebook.com/gazicanosfood" target="_blank" class="hover:text-yellow-300" aria-label="Facebook">
+                    <i class="fab fa-facebook text-2xl"></i>
+                </a>
+                <a href="https://www.instagram.com/gazicanosfood" target="_blank" class="hover:text-yellow-300" aria-label="Instagram">
+                    <i class="fab fa-instagram text-2xl"></i>
+                </a>
+                <a href="https://www.twitter.com/gazicanosfood" target="_blank" class="hover:text-yellow-300" aria-label="Twitter">
+                    <i class="fab fa-twitter text-2xl"></i>
+                </a>
+            </div>
+            <p>© 2023 Gazicanos Food. Todos os direitos reservados. Feito com paixão pelos sabores moçambicanos.</p>
+        </div>
+    </footer>
+
+    <!-- Modal for Order Details -->
+    <div id="orderModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h3>Detalhes da Encomenda</h3>
+            <p>Por favor, especifique seus pratos preferidos e quantidades. Entraremos em contato em breve!</p>
+            <button class="bg-green-600 text-white px-4 py-2 rounded mt-4" onclick="closeModal()">Fechar</button>
+        </div>
+    </div>
+
+    <script src="./script.js"> </script>
+</body>
+</html>
+</content>
+</create_file>
